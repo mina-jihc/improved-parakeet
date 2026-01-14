@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Product preview card component</title>
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body class="min-h-screen bg-gray-100 flex items-center p-6 justify-center">
+  <div class="w-full bg-yellow-50 px-8 py-12 rounded-md max-w-6xl">
+    <div class="max-w-3xl mx-auto">
+      <div class="bg-white rounded-xl flex flex-col overflow-hidden md:flex-row">
+        <div class="md:w-1/2 w-full">
+          <img src="images/image-product-desktop.jpg" class="w-full md:h-full object-cover">
+        </div>
+        <div class="md:w-1/2 w-full p-8 flex flex-col justify-between">
+          <div>
+            <p class="text-xs uppercase tracking-widest text-gray-500 mb-3">
+              Perfume
+            </p>
+
+            <h2 class="font-serif text-3xl font-bold md:text-4xl leading-tight text-gray-900 mb-4">
+              Gabrielle Essence Eau<br class="hidden md:block" />
+              De Parfum
+            </h2>
+
+            <p class="text-sm text-gray-500 mb-6">
+              A floral, solar and voluptuous interpretation composed by Olivier Polge,
+              Perfumer-Creator for the House of CHANEL.
+            </p>
+          </div>
+          <div>
+            <div class="flex items-end gap-3">
+              <span class="text-4xl font-semibold text-emerald-700">
+                $149.99
+              </span>
+              <span class="text-sm text-gray-400 line-through">
+                $169.99
+              </span>
+            </div>
+            <button class="mt-6 flex items-center gap-3 bg-emerald-700 hover:bg-emerald-800 transition text-white px-5 py-3 rounded-lg shadow">
+              <img src="images/icon-cart.svg" class="w-5 h-5">
+              Add to Cart
+            </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
